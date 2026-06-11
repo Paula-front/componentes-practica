@@ -1,17 +1,17 @@
 <template>
   <div id="app">
     <h1>Actividad Componentes Vue</h1>
-    <Padre />
+    <ComponentePadre />
   </div>
 </template>
 
 <script>
-import Padre from './components/Padre.vue'
+import ComponentePadre from './components/Padre.vue'
 
 export default {
   name: 'App',
   components: {
-    Padre
+    ComponentePadre
   }
 }
 </script>
@@ -19,5 +19,10 @@ export default {
 <style>
 body {
   font-family: Arial, sans-serif;
+}
+
+#app {
+  text-align: center;
+  margin-top: 20px;
 }
 </style>
